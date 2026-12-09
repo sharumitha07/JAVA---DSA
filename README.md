@@ -102,4 +102,16 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
