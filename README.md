@@ -89,5 +89,10 @@ B.Tech Information Technology Student
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/sharumitha07/JAVA---DSA/tree/master/0077-combinations) |
+## Array
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
