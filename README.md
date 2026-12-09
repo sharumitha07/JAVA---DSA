@@ -91,8 +91,10 @@ B.Tech Information Technology Student
 | ------- |
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/sharumitha07/JAVA---DSA/tree/master/0077-combinations) |
+| [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 ## Array
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
+| [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 <!---LeetCode Topics End-->
