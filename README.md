@@ -99,6 +99,7 @@ B.Tech Information Technology Student
 | [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
@@ -123,6 +124,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 ## Linked List
@@ -149,6 +151,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -166,6 +169,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -174,4 +178,5 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
