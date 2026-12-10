@@ -120,6 +120,7 @@ B.Tech Information Technology Student
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 ## Linked List
@@ -153,4 +154,16 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
