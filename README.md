@@ -111,6 +111,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+| [0290-word-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0290-word-pattern) |
 ## Stack
 |  |
 | ------- |
@@ -123,6 +124,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+| [0290-word-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
