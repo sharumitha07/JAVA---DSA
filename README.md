@@ -98,6 +98,7 @@ B.Tech Information Technology Student
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
+| [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -114,4 +115,20 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
+## Linked List
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
+## Design
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
