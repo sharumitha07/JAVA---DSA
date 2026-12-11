@@ -89,6 +89,7 @@ B.Tech Information Technology Student
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/sharumitha07/JAVA---DSA/tree/master/0077-combinations) |
 | [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
@@ -106,11 +107,13 @@ B.Tech Information Technology Student
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
@@ -123,6 +126,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 ## Hash Table
 |  |
 | ------- |
