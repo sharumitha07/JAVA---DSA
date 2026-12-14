@@ -182,6 +182,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+| [2485-find-the-pivot-integer](https://github.com/sharumitha07/JAVA---DSA/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Two Pointers
 |  |
@@ -214,5 +215,6 @@ B.Tech Information Technology Student
 ## Prefix Sum
 |  |
 | ------- |
+| [2485-find-the-pivot-integer](https://github.com/sharumitha07/JAVA---DSA/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 <!---LeetCode Topics End-->
