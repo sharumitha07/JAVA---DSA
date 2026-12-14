@@ -174,6 +174,7 @@ B.Tech Information Technology Student
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -186,6 +187,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2485-find-the-pivot-integer](https://github.com/sharumitha07/JAVA---DSA/tree/master/2485-find-the-pivot-integer) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Two Pointers
@@ -226,4 +228,8 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Greedy
+|  |
+| ------- |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 <!---LeetCode Topics End-->
