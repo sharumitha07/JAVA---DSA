@@ -105,6 +105,7 @@ B.Tech Information Technology Student
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -181,6 +182,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sharumitha07/JAVA---DSA/tree/master/0202-happy-number) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -209,4 +211,8 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
+## Prefix Sum
+|  |
+| ------- |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 <!---LeetCode Topics End-->
