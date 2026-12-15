@@ -113,6 +113,7 @@ B.Tech Information Technology Student
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
@@ -177,6 +178,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## Sorting
 |  |
 | ------- |
