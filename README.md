@@ -111,6 +111,7 @@ B.Tech Information Technology Student
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
+| [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
@@ -152,6 +153,7 @@ B.Tech Information Technology Student
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 ## Linked List
 |  |
 | ------- |
