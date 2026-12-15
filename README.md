@@ -108,6 +108,7 @@ B.Tech Information Technology Student
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
@@ -125,6 +126,7 @@ B.Tech Information Technology Student
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
