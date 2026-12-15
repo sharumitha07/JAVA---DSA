@@ -113,12 +113,14 @@ B.Tech Information Technology Student
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
+| [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
+| [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 ## String
 |  |
 | ------- |
