@@ -99,6 +99,7 @@ B.Tech Information Technology Student
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
+| [0303-range-sum-query-immutable](https://github.com/sharumitha07/JAVA---DSA/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
@@ -162,6 +163,7 @@ B.Tech Information Technology Student
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/sharumitha07/JAVA---DSA/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -229,6 +231,7 @@ B.Tech Information Technology Student
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/sharumitha07/JAVA---DSA/tree/master/0303-range-sum-query-immutable) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2485-find-the-pivot-integer](https://github.com/sharumitha07/JAVA---DSA/tree/master/2485-find-the-pivot-integer) |
