@@ -118,6 +118,7 @@ B.Tech Information Technology Student
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -141,6 +142,7 @@ B.Tech Information Technology Student
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -169,6 +171,7 @@ B.Tech Information Technology Student
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Linked List
 |  |
 | ------- |
@@ -271,4 +274,5 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 <!---LeetCode Topics End-->
