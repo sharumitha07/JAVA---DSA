@@ -137,6 +137,7 @@ B.Tech Information Technology Student
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -263,4 +264,8 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+## Simulation
+|  |
+| ------- |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 <!---LeetCode Topics End-->
