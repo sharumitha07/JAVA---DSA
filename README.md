@@ -113,6 +113,7 @@ B.Tech Information Technology Student
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
@@ -195,6 +196,7 @@ B.Tech Information Technology Student
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Bucket Sort
 |  |
@@ -238,6 +240,7 @@ B.Tech Information Technology Student
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Monotonic Stack
 |  |
 | ------- |
