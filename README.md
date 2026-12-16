@@ -107,6 +107,7 @@ B.Tech Information Technology Student
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -133,6 +134,7 @@ B.Tech Information Technology Student
 | [0290-word-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -159,6 +161,7 @@ B.Tech Information Technology Student
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
@@ -228,11 +231,13 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Monotonic Stack
 |  |
 | ------- |
