@@ -116,6 +116,7 @@ B.Tech Information Technology Student
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
@@ -139,6 +140,7 @@ B.Tech Information Technology Student
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -242,6 +244,7 @@ B.Tech Information Technology Student
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Monotonic Stack
 |  |
 | ------- |
