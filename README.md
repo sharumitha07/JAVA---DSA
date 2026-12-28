@@ -107,6 +107,7 @@ B.Tech Information Technology Student
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
@@ -242,6 +243,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sharumitha07/JAVA---DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Bit Manipulation
 |  |
