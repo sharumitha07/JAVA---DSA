@@ -127,6 +127,7 @@ B.Tech Information Technology Student
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sharumitha07/JAVA---DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/sharumitha07/JAVA---DSA/tree/master/3079-find-the-sum-of-encrypted-integers) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/sharumitha07/JAVA---DSA/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -184,6 +185,7 @@ B.Tech Information Technology Student
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Linked List
 |  |
 | ------- |
