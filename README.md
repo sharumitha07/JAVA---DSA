@@ -127,6 +127,7 @@ B.Tech Information Technology Student
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/sharumitha07/JAVA---DSA/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/sharumitha07/JAVA---DSA/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Dynamic Programming
 |  |
