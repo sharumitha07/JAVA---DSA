@@ -121,6 +121,7 @@ B.Tech Information Technology Student
 | [2563-count-the-number-of-fair-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sharumitha07/JAVA---DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -280,6 +281,7 @@ B.Tech Information Technology Student
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2485-find-the-pivot-integer](https://github.com/sharumitha07/JAVA---DSA/tree/master/2485-find-the-pivot-integer) |
 | [2574-left-and-right-sum-differences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2574-left-and-right-sum-differences) |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Quicksort
 |  |
