@@ -99,6 +99,7 @@ B.Tech Information Technology Student
 | [0039-combination-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0216-combination-sum-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0216-combination-sum-iii) |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
 | [0303-range-sum-query-immutable](https://github.com/sharumitha07/JAVA---DSA/tree/master/0303-range-sum-query-immutable) |
@@ -138,6 +139,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
+| [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 ## String
@@ -163,6 +165,7 @@ B.Tech Information Technology Student
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Bracket Sequences
@@ -282,6 +285,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Prefix Sum
@@ -312,4 +316,8 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Matrix
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
