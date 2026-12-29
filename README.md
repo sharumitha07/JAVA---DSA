@@ -149,6 +149,7 @@ B.Tech Information Technology Student
 | [0022-generate-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0290-word-pattern) |
+| [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -166,6 +167,7 @@ B.Tech Information Technology Student
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
+| [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Bracket Sequences
@@ -286,6 +288,7 @@ B.Tech Information Technology Student
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
+| [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Prefix Sum
@@ -306,6 +309,7 @@ B.Tech Information Technology Student
 ## Greedy
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Simulation
 |  |
