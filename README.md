@@ -154,6 +154,7 @@ B.Tech Information Technology Student
 | [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [0383-ransom-note](https://github.com/sharumitha07/JAVA---DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
+| [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
@@ -170,6 +171,7 @@ B.Tech Information Technology Student
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -292,6 +294,7 @@ B.Tech Information Technology Student
 | [0084-largest-rectangle-in-histogram](https://github.com/sharumitha07/JAVA---DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -314,6 +317,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Simulation
 |  |
