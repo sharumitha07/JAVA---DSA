@@ -112,6 +112,7 @@ B.Tech Information Technology Student
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
+| [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -177,6 +178,7 @@ B.Tech Information Technology Student
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
+| [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -194,6 +196,7 @@ B.Tech Information Technology Student
 | [0389-find-the-difference](https://github.com/sharumitha07/JAVA---DSA/tree/master/0389-find-the-difference) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
+| [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
@@ -302,10 +305,12 @@ B.Tech Information Technology Student
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
+| [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sharumitha07/JAVA---DSA/tree/master/0303-range-sum-query-immutable) |
+| [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
