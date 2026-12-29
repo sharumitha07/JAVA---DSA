@@ -104,6 +104,7 @@ B.Tech Information Technology Student
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
+| [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0705-design-hashset](https://github.com/sharumitha07/JAVA---DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sharumitha07/JAVA---DSA/tree/master/0706-design-hashmap) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
@@ -160,6 +161,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0020-valid-parentheses](https://github.com/sharumitha07/JAVA---DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
+| [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Bracket Sequences
 |  |
@@ -228,6 +230,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
+| [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 ## Math
 |  |
 | ------- |
@@ -255,6 +258,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sharumitha07/JAVA---DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -275,6 +279,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sharumitha07/JAVA---DSA/tree/master/0042-trapping-rain-water) |
+| [0456-132-pattern](https://github.com/sharumitha07/JAVA---DSA/tree/master/0456-132-pattern) |
 | [0853-car-fleet](https://github.com/sharumitha07/JAVA---DSA/tree/master/0853-car-fleet) |
 ## Prefix Sum
 |  |
