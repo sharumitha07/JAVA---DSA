@@ -165,6 +165,7 @@ B.Tech Information Technology Student
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -185,6 +186,7 @@ B.Tech Information Technology Student
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -342,6 +344,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Range Minimum/Maximum Query
 |  |
