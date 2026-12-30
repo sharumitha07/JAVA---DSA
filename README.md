@@ -123,6 +123,7 @@ B.Tech Information Technology Student
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1991-find-the-middle-index-in-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/sharumitha07/JAVA---DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -183,6 +184,7 @@ B.Tech Information Technology Student
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
+| [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -312,6 +314,7 @@ B.Tech Information Technology Student
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
+| [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Prefix Sum
 |  |
 | ------- |
