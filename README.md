@@ -118,6 +118,7 @@ B.Tech Information Technology Student
 | [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sharumitha07/JAVA---DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -188,6 +189,7 @@ B.Tech Information Technology Student
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sharumitha07/JAVA---DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
@@ -353,6 +355,7 @@ B.Tech Information Technology Student
 ## Simulation
 |  |
 | ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sharumitha07/JAVA---DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sharumitha07/JAVA---DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -369,6 +372,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sharumitha07/JAVA---DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
