@@ -116,6 +116,7 @@ B.Tech Information Technology Student
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
@@ -181,6 +182,7 @@ B.Tech Information Technology Student
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -309,6 +311,7 @@ B.Tech Information Technology Student
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0962-maximum-width-ramp](https://github.com/sharumitha07/JAVA---DSA/tree/master/0962-maximum-width-ramp) |
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -330,6 +333,7 @@ B.Tech Information Technology Student
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sharumitha07/JAVA---DSA/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
+| [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Simulation
 |  |
