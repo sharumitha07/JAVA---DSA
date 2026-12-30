@@ -168,6 +168,7 @@ B.Tech Information Technology Student
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/sharumitha07/JAVA---DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3983-subsequence-after-one-replacement](https://github.com/sharumitha07/JAVA---DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -189,6 +190,7 @@ B.Tech Information Technology Student
 | [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/sharumitha07/JAVA---DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -349,6 +351,7 @@ B.Tech Information Technology Student
 | ------- |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/sharumitha07/JAVA---DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Range Minimum/Maximum Query
 |  |
