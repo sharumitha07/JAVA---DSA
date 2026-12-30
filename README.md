@@ -166,6 +166,7 @@ B.Tech Information Technology Student
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/sharumitha07/JAVA---DSA/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sharumitha07/JAVA---DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/sharumitha07/JAVA---DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -187,6 +188,7 @@ B.Tech Information Technology Student
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2104-sum-of-subarray-ranges](https://github.com/sharumitha07/JAVA---DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/sharumitha07/JAVA---DSA/tree/master/2211-count-collisions-on-a-road) |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -209,6 +211,7 @@ B.Tech Information Technology Student
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sharumitha07/JAVA---DSA/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2670-find-the-distinct-difference-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/2670-find-the-distinct-difference-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/sharumitha07/JAVA---DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -340,6 +343,7 @@ B.Tech Information Technology Student
 | [0402-remove-k-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/0402-remove-k-digits) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/sharumitha07/JAVA---DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sharumitha07/JAVA---DSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/sharumitha07/JAVA---DSA/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 ## Simulation
 |  |
 | ------- |
