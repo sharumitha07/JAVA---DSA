@@ -115,6 +115,7 @@ B.Tech Information Technology Student
 | [1124-longest-well-performing-interval](https://github.com/sharumitha07/JAVA---DSA/tree/master/1124-longest-well-performing-interval) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sharumitha07/JAVA---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/sharumitha07/JAVA---DSA/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sharumitha07/JAVA---DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/sharumitha07/JAVA---DSA/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/sharumitha07/JAVA---DSA/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
@@ -145,6 +146,7 @@ B.Tech Information Technology Student
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
 | [0377-combination-sum-iv](https://github.com/sharumitha07/JAVA---DSA/tree/master/0377-combination-sum-iv) |
 | [0907-sum-of-subarray-minimums](https://github.com/sharumitha07/JAVA---DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sharumitha07/JAVA---DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 ## String
 |  |
@@ -225,6 +227,7 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/sharumitha07/JAVA---DSA/tree/master/0220-contains-duplicate-iii) |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/sharumitha07/JAVA---DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## Sorting
 |  |
@@ -341,4 +344,16 @@ B.Tech Information Technology Student
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sharumitha07/JAVA---DSA/tree/master/0085-maximal-rectangle) |
+## Queue
+|  |
+| ------- |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [1425-constrained-subsequence-sum](https://github.com/sharumitha07/JAVA---DSA/tree/master/1425-constrained-subsequence-sum) |
 <!---LeetCode Topics End-->
